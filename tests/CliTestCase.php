@@ -18,7 +18,7 @@ use PHPUnit\Framework\TestCase;
  */
 class CliTestCase extends TestCase
 {
-    protected static $ou = __DIR__ . '/output';
+    protected static $ou = __DIR__ . '/output.tmp';
 
     public static function setUpBeforeClass()
     {

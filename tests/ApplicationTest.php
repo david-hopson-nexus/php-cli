@@ -18,8 +18,8 @@ use PHPUnit\Framework\TestCase;
 
 class ApplicationTest extends TestCase
 {
-    protected static $in = __DIR__ . '/input';
-    protected static $ou = __DIR__ . '/output';
+    protected static $in = __DIR__ . '/input.tmp';
+    protected static $ou = __DIR__ . '/output.tmp';
 
     public function setUp()
     {

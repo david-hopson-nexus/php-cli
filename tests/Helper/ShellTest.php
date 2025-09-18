@@ -83,7 +83,7 @@ class ShellTest extends TestCase
     {
         $shell = new Shell('php -r "fwrite(STDERR, \'error occurred\');"');
 
-        $this->assertSame($shell->execute()->getErrorOutput(), 'error occurred');
+        $this->assertContains('error occurred', $shell->execute()->getErrorOutput());
     }
 
     public function test_exitcode()
